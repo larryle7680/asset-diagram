@@ -17,6 +17,7 @@ public class Portfolio extends FixedAsset{
         this.name = name1;
     }
 
+    //this method will add stuff inside my empty ArrayList of valuables.
     public void add (Valuable asset){
         this.valuables.add(asset);
     }
