@@ -13,6 +13,6 @@ public class Gold extends FixedAsset{
 
     @Override
     public double getValue() {
-        super.getValue();
+      return  super.getValue();
     }
 }

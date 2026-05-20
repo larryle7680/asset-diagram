@@ -11,12 +11,23 @@ public class Portfolio extends FixedAsset{
     private ArrayList<Valuable> valuables = new ArrayList<>();
 
     //Constructor
-
-
     public Portfolio(String name, double marketValue, String owner, String name1) {
         super(name, marketValue);
         this.owner = owner;
         this.name = name1;
+    }
+
+    public void add (Valuable asset){
+        this.valuables.add(asset);
+    }
+
+    //getValue to loop through all the stuff in my List and add it all together to get a totalValue
+    public double getValue(){
+        double totalValue = 0;
+        for(Valuable asset : valuables){
+        totalValue += asset.getValue();
+        }
+        return totalValue;
     }
 
     //getMostValuable method
@@ -31,6 +42,7 @@ public class Portfolio extends FixedAsset{
                 mostValuable = asset;
             }
         }
+        System.out.println("The most valuable is: " + mostValuable);
     }
 
     //getLeastValuable method
@@ -42,6 +54,7 @@ public class Portfolio extends FixedAsset{
                 leastValuable = asset;
             }
         }
+        System.out.println("The least valuable is: " + leastValuable);
     }
 
 }
