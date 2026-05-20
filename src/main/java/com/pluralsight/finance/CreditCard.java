@@ -16,19 +16,19 @@ public class CreditCard implements Valuable {
     }
 
     //Methods for BankAccount
-    public double charge(){
-        return 0;
+    public void charge(double amount){
+        this.balance += amount;
     }
 
-    public double pay(){
-        return 0;
+    public void pay(double amount){
+        this.balance += amount;
     }
 
 
     //Override method
     @Override
-    public void getValue() {
-
+    public double getValue() {
+        return balance;
     }
 
 

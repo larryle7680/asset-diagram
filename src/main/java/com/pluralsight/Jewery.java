@@ -13,7 +13,8 @@ public class Jewery extends FixedAsset {
 
     //Override method
     @Override
-    public void getValue() {
-        super.getValue();
+    public double getValue() {
+        return super.getValue();
+
     }
 }

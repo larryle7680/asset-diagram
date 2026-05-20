@@ -16,18 +16,18 @@ public class BankAccount implements Valuable {
     }
 
     //Methods for BankAccount
-    public double deposit(){
-        return 0;
+    public void deposit(double amount){
+        this.balance += amount;
     }
 
-    public double withdraw(){
-        return 0;
+    public void withdraw(double amount){
+        this.balance -= amount;
     }
 
 
     //Override method
     @Override
-    public void getValue() {
-
+    public double getValue() {
+        return balance;
     }
 }

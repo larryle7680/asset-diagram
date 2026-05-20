@@ -17,7 +17,7 @@ public class House extends FixedAsset{
 
     //Overide method
     @Override
-    public void getValue() {
-        super.getValue();
+    public double getValue() {
+        return this.squareFeet / getMarketValue();
     }
 }

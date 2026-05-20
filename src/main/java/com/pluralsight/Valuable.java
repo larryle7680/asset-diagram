@@ -2,6 +2,6 @@ package com.pluralsight;
 
 public interface Valuable {
 
-    void getValue();
+    public double getValue();
 
 }
